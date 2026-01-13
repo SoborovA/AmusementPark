@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9dc998a9-374f-4ff9-83b2-ee8a02cc658e">
+  <producedTypes>
+    <selectionType typeId="fee388c9-db45-4120-91bc-5cc03e4def45" valueTypeId="464f39d6-0131-4af2-a3d0-11cc7f24eb0c"/>
+    <listType typeId="46a7d703-3cdb-44e6-933c-992ab5ab6bdc" valueTypeId="585983c2-26f6-410a-a1f6-88b2a3811966"/>
+    <managerType typeId="5c2dcca8-1cc5-4640-8db0-957f86faa939" valueTypeId="0c941f5c-0a87-4033-865a-1ed158d41cc8"/>
+    <recordSetType typeId="516e2300-62ec-4ff1-ad8f-218066446d26" valueTypeId="664af356-b479-49ce-a18d-42cffa80cc5f"/>
+    <recordKeyType typeId="1a449b1c-e802-4999-89a9-6fef25cfaccf" valueTypeId="312e2dd7-6919-45a2-8b42-f4fba3782fd9"/>
+    <recordType typeId="6c5a1a25-4f0d-4803-afd4-c46bde83d207" valueTypeId="b4516f2f-fbd4-4b4e-b58f-6c977129fdd8"/>
+  </producedTypes>
+  <name>АктивныеПосещения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Активные посещения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="dce33ecd-3360-43bd-9948-215ab938a98e">
+    <name>КоличествоПосещений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество посещений</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="47df0c6a-e724-4676-8bdd-899225825a8d">
+    <name>Основание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПродажаБилета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="7a4e18af-df77-4b88-bbf2-908fa1b883aa">
+    <name>Атракцион</name>
+    <synonym>
+      <key>ru</key>
+      <value>Атракцион</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Атракционы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

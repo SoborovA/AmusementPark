@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d857a19b-6d2a-4e72-bdcf-21a743f78922">
+  <producedTypes>
+    <objectType typeId="c82bb2d8-f3e3-4dab-b31d-54323c0a6d4b" valueTypeId="90b25a5e-6ddd-4413-bbe7-d92853450aae"/>
+    <refType typeId="7ece3ea6-c0d8-490d-a86c-e74deb98749f" valueTypeId="70a2aa47-2476-43d0-a63c-22fcda92264c"/>
+    <selectionType typeId="f81cb4f2-8ee9-4a81-9636-aa19e5d0d924" valueTypeId="a5fb56c3-d730-4f80-b9ad-ce84ff78fee5"/>
+    <listType typeId="be20e0c0-b1b6-40bf-bfff-b8f97c6f1a7d" valueTypeId="04da3663-b310-4294-91d2-75353b767bb9"/>
+    <managerType typeId="a2306f13-4ef5-45a5-b1b6-f323e6345f3f" valueTypeId="c9c4fe83-5ab3-41bf-a981-3e05176f7508"/>
+  </producedTypes>
+  <name>Атракционы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Атракционы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Атракционы.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Атракционы.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Атракцион</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

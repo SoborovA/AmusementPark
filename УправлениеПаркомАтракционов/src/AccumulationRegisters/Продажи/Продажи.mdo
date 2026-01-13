@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2a8789e0-ba8c-4b5c-a4fb-6726dd1a7c8a">
+  <producedTypes>
+    <selectionType typeId="d6b49f6b-08ab-4996-8bfc-42c364da06fb" valueTypeId="f3bacb60-c50e-4f20-8560-eaff05d63a03"/>
+    <listType typeId="6ca631b5-fefe-4b11-bf79-ec6fab465d4a" valueTypeId="1b7c523d-e856-4d5e-87bf-1b3b62e27b30"/>
+    <managerType typeId="29276a26-a568-431a-a259-08e0f183a904" valueTypeId="3cdec24c-7ca2-4f98-97f8-34a3fb9e3e37"/>
+    <recordSetType typeId="c79601f2-d029-4e4a-86d0-d116442bef29" valueTypeId="1639b51a-bacd-48b3-8661-7ddb8ee5097d"/>
+    <recordKeyType typeId="b0c60e90-43c9-44eb-9b53-917f9a7fd863" valueTypeId="4e399356-786c-4f64-a861-6a7ffbfa4b09"/>
+    <recordType typeId="2204965c-310c-4cdc-be9d-597988210944" valueTypeId="0c1a564d-33a4-40dd-a113-4c723073651b"/>
+  </producedTypes>
+  <name>Продажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="9d49d841-3556-4789-8697-d390c90e65a0">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="559229ab-03f0-49fd-a043-4ea9f3ad81c7">
+    <name>Атракционы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Атракционы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Атракционы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

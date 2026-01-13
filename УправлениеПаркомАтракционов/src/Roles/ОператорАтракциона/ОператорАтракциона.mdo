@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="044b5f15-41a3-4f0d-a261-cba81d6c2238">
+  <name>ОператорАтракциона</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оператор атракциона</value>
+  </synonym>
+</mdclass:Role>

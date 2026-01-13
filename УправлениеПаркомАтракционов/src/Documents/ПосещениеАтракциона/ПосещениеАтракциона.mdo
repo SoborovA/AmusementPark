@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ddd890ae-ff07-4f4d-94ec-c6706f2da3af">
+  <producedTypes>
+    <objectType typeId="3285a3c2-96fd-4013-8041-c0a85b95afe8" valueTypeId="31ff2080-a922-4c01-9d43-8ed8639fd978"/>
+    <refType typeId="9edbda7f-acde-4e31-9dee-c306c46cd0db" valueTypeId="48bc4184-1ee3-4f0e-8c45-57c007cc444b"/>
+    <selectionType typeId="7a0cc349-01a5-4311-91d2-362e3eefcad2" valueTypeId="29418146-f59d-4efa-afbe-973cc9a7c785"/>
+    <listType typeId="c5bc5c44-7a78-479b-8c43-fd9d3778d190" valueTypeId="e7013b80-a907-4069-a894-5fff46f9df5d"/>
+    <managerType typeId="3e9071f9-1019-4ca7-96b2-935264991f4f" valueTypeId="2fcebf81-94a0-4ca9-b18e-f6c45c48015f"/>
+  </producedTypes>
+  <name>ПосещениеАтракциона</name>
+  <synonym>
+    <key>ru</key>
+    <value>Посещение атракциона</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПосещениеАтракциона.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.АктивныеПосещения</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="eedd323c-daa7-47d9-b027-bdbfe73d5f72">
+    <name>Атракцион</name>
+    <synonym>
+      <key>ru</key>
+      <value>Атракцион</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Атракционы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="30a7cff4-10eb-4029-a555-4443bd4bf59f">
+    <name>Основание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПродажаБилета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>
